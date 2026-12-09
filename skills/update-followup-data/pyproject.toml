@@ -1,0 +1,11 @@
+[project]
+name = "update-followup-data"
+version = "0.1.0"
+description = "Public-safe tooling and skill docs for longitudinal lab follow-up workbook updates."
+requires-python = ">=3.11"
+dependencies = [
+  "openpyxl>=3.1,<4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

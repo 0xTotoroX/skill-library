@@ -1,0 +1,7 @@
+interface:
+  display_name: "简历设计系统"
+  short_description: "用四套精准主题生成通用简历"
+  brand_color: "#111827"
+  default_prompt: "Use $resume-design-system to turn my provided resume content into a polished resume with one of the four built-in themes, and create native editable DOCX when requested."
+policy:
+  allow_implicit_invocation: true

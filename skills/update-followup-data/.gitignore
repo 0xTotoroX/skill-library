@@ -1,0 +1,30 @@
+# Private medical data
+data/
+private/
+cases/
+reports/
+references/patient-context.local.md
+
+# Local exports
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Backup folders
+备份/
+backup/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+uv.lock
+
+# OS/editor
+.DS_Store
