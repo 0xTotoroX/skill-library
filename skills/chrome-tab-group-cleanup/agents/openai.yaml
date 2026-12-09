@@ -1,0 +1,7 @@
+interface:
+  display_name: "Chrome 标签页分组清理"
+  short_description: "导出、取消固定、合并和清理 Chrome 已保存分组"
+  default_prompt: "Use $chrome-tab-group-cleanup to inspect my Chrome saved tab groups, generate a cleanup plan, and safely unpin, merge, delete, or verify them."
+
+policy:
+  allow_implicit_invocation: true

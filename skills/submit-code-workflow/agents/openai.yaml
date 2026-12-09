@@ -1,0 +1,7 @@
+interface:
+  display_name: "提交代码工作流"
+  short_description: "确认笔记、提交、推送、tag 与 Release"
+  default_prompt: "Use $submit-code-workflow to review the current repo and confirm whether to create notes, commit, push, tag, and publish a GitHub Release."
+
+policy:
+  allow_implicit_invocation: true
